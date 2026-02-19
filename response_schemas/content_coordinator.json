@@ -1,0 +1,35 @@
+{
+  "agent_name": "Content Coordinator",
+  "agent_id": "6997347b6193c0774e0bbb73",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "title": { "type": "string" },
+      "content": { "type": "string" },
+      "meta_description": { "type": "string" },
+      "research_summary": { "type": "string" },
+      "key_findings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "finding": { "type": "string" },
+            "source": { "type": "string" }
+          },
+          "required": ["finding", "source"],
+          "additionalProperties": false
+        }
+      },
+      "suggested_tags": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "word_count": { "type": "number" }
+    },
+    "required": ["title", "content", "meta_description", "research_summary", "key_findings", "suggested_tags", "word_count"],
+    "additionalProperties": false
+  }
+}

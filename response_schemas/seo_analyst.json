@@ -1,0 +1,89 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "69973491af750e230a90288b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "overall_score": { "type": "number" },
+      "keyword_analysis": {
+        "type": "object",
+        "properties": {
+          "primary_keywords": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "keyword": { "type": "string" },
+                "density": { "type": "string" },
+                "recommendation": { "type": "string" }
+              },
+              "required": ["keyword", "density", "recommendation"],
+              "additionalProperties": false
+            }
+          },
+          "missing_keywords": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        },
+        "required": ["primary_keywords", "missing_keywords"],
+        "additionalProperties": false
+      },
+      "readability": {
+        "type": "object",
+        "properties": {
+          "score": { "type": "number" },
+          "level": { "type": "string" },
+          "suggestions": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        },
+        "required": ["score", "level", "suggestions"],
+        "additionalProperties": false
+      },
+      "meta_suggestions": {
+        "type": "object",
+        "properties": {
+          "title_tag": { "type": "string" },
+          "meta_description": { "type": "string" },
+          "h1_suggestion": { "type": "string" }
+        },
+        "required": ["title_tag", "meta_description", "h1_suggestion"],
+        "additionalProperties": false
+      },
+      "competitor_comparison": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "competitor_url": { "type": "string" },
+            "strengths": { "type": "string" },
+            "weaknesses": { "type": "string" },
+            "opportunities": { "type": "string" }
+          },
+          "required": ["competitor_url", "strengths", "weaknesses", "opportunities"],
+          "additionalProperties": false
+        }
+      },
+      "recommendations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "category": { "type": "string" },
+            "priority": { "type": "string" },
+            "action": { "type": "string" }
+          },
+          "required": ["category", "priority", "action"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["overall_score", "keyword_analysis", "readability", "meta_suggestions", "competitor_comparison", "recommendations"],
+    "additionalProperties": false
+  }
+}

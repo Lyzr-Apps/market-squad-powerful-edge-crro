@@ -1,0 +1,92 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "69973491af750e230a90288b",
+  "description": "Analyzes content for SEO optimization including keyword density, readability, meta suggestions, and performs competitor content comparison using web research.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_score": "number",
+    "keyword_analysis": {
+      "primary_keywords": [
+        {
+          "keyword": "string",
+          "density": "string",
+          "recommendation": "string"
+        }
+      ],
+      "missing_keywords": [
+        "string"
+      ]
+    },
+    "readability": {
+      "score": "number",
+      "level": "string",
+      "suggestions": [
+        "string"
+      ]
+    },
+    "meta_suggestions": {
+      "title_tag": "string",
+      "meta_description": "string",
+      "h1_suggestion": "string"
+    },
+    "competitor_comparison": [
+      {
+        "competitor_url": "string",
+        "strengths": "string",
+        "weaknesses": "string",
+        "opportunities": "string"
+      }
+    ],
+    "recommendations": [
+      {
+        "category": "string",
+        "priority": "string",
+        "action": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "overall_score": 0,
+    "keyword_analysis": {
+      "primary_keywords": [
+        {
+          "keyword": "sample string",
+          "density": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "missing_keywords": [
+        "sample string"
+      ]
+    },
+    "readability": {
+      "score": 0,
+      "level": "sample string",
+      "suggestions": [
+        "sample string"
+      ]
+    },
+    "meta_suggestions": {
+      "title_tag": "sample string",
+      "meta_description": "sample string",
+      "h1_suggestion": "sample string"
+    },
+    "competitor_comparison": [
+      {
+        "competitor_url": "sample string",
+        "strengths": "sample string",
+        "weaknesses": "sample string",
+        "opportunities": "sample string"
+      }
+    ],
+    "recommendations": [
+      {
+        "category": "sample string",
+        "priority": "sample string",
+        "action": "sample string"
+      }
+    ]
+  }
+}

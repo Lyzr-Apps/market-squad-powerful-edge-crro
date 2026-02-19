@@ -1,0 +1,65 @@
+{
+  "app_name": "Marketing Command Center",
+  "agents": {
+    "content_coordinator": {
+      "agent_id": "6997347b6193c0774e0bbb73",
+      "name": "Content Coordinator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "managed_agents": [
+        {
+          "agent_id": "69973455ef9dbe291e155c9e",
+          "name": "Research Agent",
+          "role": "sub-agent"
+        },
+        {
+          "agent_id": "69973463c8351b184823d7de",
+          "name": "Content Writer Agent",
+          "role": "sub-agent"
+        }
+      ]
+    },
+    "research_agent": {
+      "agent_id": "69973455ef9dbe291e155c9e",
+      "name": "Research Agent",
+      "type": "sub-agent",
+      "model": "sonar-pro",
+      "provider": "Perplexity",
+      "parent_manager_id": "6997347b6193c0774e0bbb73"
+    },
+    "content_writer": {
+      "agent_id": "69973463c8351b184823d7de",
+      "name": "Content Writer Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "parent_manager_id": "6997347b6193c0774e0bbb73"
+    },
+    "seo_analyst": {
+      "agent_id": "69973491af750e230a90288b",
+      "name": "SEO Analyst Agent",
+      "type": "independent",
+      "model": "sonar-pro",
+      "provider": "Perplexity"
+    },
+    "graphic_designer": {
+      "agent_id": "6997349f4244c70789da254c",
+      "name": "Graphic Designer Agent",
+      "type": "independent",
+      "model": "gemini-2.5-flash",
+      "provider": "Google",
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview"
+      },
+      "has_module_outputs": true
+    }
+  },
+  "agent_ids": [
+    "69973455ef9dbe291e155c9e",
+    "69973463c8351b184823d7de",
+    "6997347b6193c0774e0bbb73",
+    "69973491af750e230a90288b",
+    "6997349f4244c70789da254c"
+  ]
+}

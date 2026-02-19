@@ -1,0 +1,40 @@
+{
+  "agent_name": "Content Coordinator",
+  "agent_id": "6997347b6193c0774e0bbb73",
+  "description": "Coordinates research and writing sub-agents, routes topic and keywords to research agent, then passes findings to writer, and aggregates the final polished content piece.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "content": "string",
+    "meta_description": "string",
+    "research_summary": "string",
+    "key_findings": [
+      {
+        "finding": "string",
+        "source": "string"
+      }
+    ],
+    "suggested_tags": [
+      "string"
+    ],
+    "word_count": "number"
+  },
+  "example_response": {
+    "title": "sample string",
+    "content": "sample string",
+    "meta_description": "sample string",
+    "research_summary": "sample string",
+    "key_findings": [
+      {
+        "finding": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "suggested_tags": [
+      "sample string"
+    ],
+    "word_count": 0
+  }
+}

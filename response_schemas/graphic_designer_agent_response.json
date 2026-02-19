@@ -1,0 +1,26 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "6997349f4244c70789da254c",
+  "description": "Generates marketing graphics such as blog hero images, social media visuals, and banners based on user descriptions and content context.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "description": "string",
+    "style_notes": "string",
+    "format": "string"
+  },
+  "example_response": {
+    "description": "sample string",
+    "style_notes": "sample string",
+    "format": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

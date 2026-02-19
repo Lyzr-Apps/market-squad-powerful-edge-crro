@@ -1,0 +1,35 @@
+{
+  "agent_name": "Research Agent",
+  "agent_id": "69973455ef9dbe291e155c9e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "topic_summary": { "type": "string" },
+      "key_findings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "finding": { "type": "string" },
+            "source": { "type": "string" }
+          },
+          "required": ["finding", "source"],
+          "additionalProperties": false
+        }
+      },
+      "statistics": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "trending_angles": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    },
+    "required": ["topic_summary", "key_findings", "statistics", "trending_angles"],
+    "additionalProperties": false
+  }
+}

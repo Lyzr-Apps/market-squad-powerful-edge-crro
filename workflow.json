@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "content_coordinator",
+      "type": "Agent",
+      "label": "Content Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6997347b6193c0774e0bbb73",
+      "agent_type": "manager",
+      "model": "gpt-4.1",
+      "provider": "OpenAI"
+    },
+    {
+      "id": "research_agent",
+      "type": "Agent",
+      "label": "Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69973455ef9dbe291e155c9e",
+      "agent_type": "sub-agent",
+      "model": "sonar-pro",
+      "provider": "Perplexity",
+      "parent_manager": "6997347b6193c0774e0bbb73"
+    },
+    {
+      "id": "content_writer",
+      "type": "Agent",
+      "label": "Content Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69973463c8351b184823d7de",
+      "agent_type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "parent_manager": "6997347b6193c0774e0bbb73"
+    },
+    {
+      "id": "seo_analyst",
+      "type": "Agent",
+      "label": "SEO Analyst Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69973491af750e230a90288b",
+      "agent_type": "independent",
+      "model": "sonar-pro",
+      "provider": "Perplexity"
+    },
+    {
+      "id": "graphic_designer",
+      "type": "Agent",
+      "label": "Graphic Designer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6997349f4244c70789da254c",
+      "agent_type": "independent",
+      "model": "gemini-2.5-flash",
+      "provider": "Google",
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview"
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "content_coordinator" },
+    { "source": "content_coordinator", "target": "research_agent" },
+    { "source": "content_coordinator", "target": "content_writer" },
+    { "source": "input_node", "target": "seo_analyst" },
+    { "source": "input_node", "target": "graphic_designer" },
+    { "source": "content_coordinator", "target": "output_node" },
+    { "source": "seo_analyst", "target": "output_node" },
+    { "source": "graphic_designer", "target": "output_node" }
+  ]
+}

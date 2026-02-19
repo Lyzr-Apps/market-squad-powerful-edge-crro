@@ -1,0 +1,17 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "6997349f4244c70789da254c",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "description": { "type": "string" },
+      "style_notes": { "type": "string" },
+      "format": { "type": "string" }
+    },
+    "required": ["description", "style_notes", "format"],
+    "additionalProperties": false
+  }
+}
